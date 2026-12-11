@@ -1,5 +1,5 @@
 Name:           golang-1.27
-Version:        1.27.4
+Version:        1.27.5
 Release:        1%{?dist}
 Summary:        The Go Programming Language (1.27 series)
 
@@ -52,5 +52,5 @@ ln -s %{goroot}/bin/gofmt %{buildroot}%{_bindir}/gofmt-1.27
 %{goroot}/
 
 %changelog
-* Wed Apr 01 2027 Andres <andres@kubetail.com> - 1.27.4-1
+* Wed Apr 01 2027 Andres <andres@kubetail.com> - 1.27.5-1
 - Initial package
